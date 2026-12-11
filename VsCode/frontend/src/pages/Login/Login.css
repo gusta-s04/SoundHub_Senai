@@ -1,0 +1,69 @@
+.area-login {
+    display: grid;
+    place-items: center;
+    min-height: 100vh;
+    padding: 30px 16px;
+    background:
+        linear-gradient(rgba(5, 4, 13, 0.35), rgba(5, 4, 13, 0.35)),
+        url('../../assets/fundo-login.jpeg') center / cover no-repeat;
+}
+
+.cartao-login {
+    width: 100%;
+    max-width: 430px;
+    padding: 40px 36px 30px;
+    border-radius: 26px;
+    background: rgba(60, 60, 66, 0.55);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(22px);
+    -webkit-backdrop-filter: blur(22px);
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+}
+
+.logo-login { display: flex; justify-content: center; margin-bottom: 26px; }
+
+.descricao-login { font-size: 1.15rem; font-weight: 500; line-height: 1.3; margin-bottom: 34px; }
+
+.cartao-login form { display: flex; flex-direction: column; }
+
+.campo-login {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    height: 58px;
+    padding: 0 20px;
+    margin-bottom: 22px;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.14);
+    border: 1px solid transparent;
+}
+
+.campo-login:focus-within { border-color: var(--primario); }
+.campo-login i { color: #e4e2f0; font-size: 1.05rem; width: 18px; }
+.campo-login input { flex: 1; background: transparent; font-size: 1.1rem; }
+.campo-login input::placeholder { color: rgba(255, 255, 255, 0.55); }
+
+.opcoes-login { display: flex; justify-content: space-between; align-items: center; margin: 2px 0 26px; font-size: 0.9rem; }
+.opcoes-login a { color: #6d5cff; font-weight: 500; }
+.lembrar { display: flex; align-items: center; gap: 10px; cursor: pointer; }
+.lembrar input { width: 18px; height: 18px; accent-color: var(--primario); }
+
+.botao-entrar {
+    height: 54px;
+    margin: 0 18px;
+    border-radius: 10px;
+    background: var(--primario-escuro);
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: var(--texto);
+    transition: filter 0.2s;
+}
+
+.botao-entrar:hover { filter: brightness(1.2); }
+.botao-entrar:disabled { opacity: 0.6; cursor: not-allowed; }
+
+.mensagem-cadastro { margin-top: 22px; text-align: center; font-size: 0.8rem; }
+.mensagem-cadastro a { color: #6d5cff; }
+
+.erro-login { color: #ff8f8f; margin-bottom: 16px; }
+.aviso-login { color: #cfcbff; margin-bottom: 16px; font-size: 0.9rem; }

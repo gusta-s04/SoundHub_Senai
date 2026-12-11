@@ -1,0 +1,41 @@
+.perfil-grade { display: grid; grid-template-columns: 300px 1fr; gap: 24px; align-items: start; }
+
+.perfil-resumo { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 6px; padding: 34px 20px; }
+.perfil-resumo > h2 { display: block; margin: 14px 0 0; }
+.perfil-resumo > h2::before { display: none; }
+.perfil-resumo p { color: var(--texto-suave); }
+
+.avatar.grande { width: 120px; height: 120px; font-size: 3rem; box-shadow: 0 0 0 4px rgba(79, 53, 245, 0.35); }
+
+.plano {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 10px;
+    padding: 6px 16px;
+    border-radius: 999px;
+    background: rgba(79, 53, 245, 0.2);
+    color: #b9adff;
+    font-size: 0.9rem;
+}
+
+.estatisticas { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 16px; }
+
+.estatistica {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    padding: 20px 10px;
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid var(--borda);
+}
+
+.estatistica i { font-size: 1.3rem; color: var(--primario-claro); }
+.estatistica strong { font-size: 1.7rem; }
+.estatistica span { font-size: 0.85rem; color: var(--texto-suave); }
+
+@media (max-width: 850px) {
+    .perfil-grade { grid-template-columns: 1fr; }
+}

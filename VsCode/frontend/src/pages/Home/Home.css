@@ -1,0 +1,61 @@
+.destaque {
+    position: relative;
+    display: flex;
+    align-items: center;
+    min-height: 320px;
+    padding: 36px 48px;
+    overflow: hidden;
+    border-radius: 20px;
+    border: 1px solid var(--borda);
+    background:
+        radial-gradient(600px 300px at 80% 50%, rgba(79, 53, 245, 0.28), transparent 70%),
+        #05040d;
+}
+
+.destaque-texto { position: relative; z-index: 2; max-width: 520px; }
+.destaque-etiqueta { letter-spacing: 0.5em; font-size: 0.85rem; font-weight: 600; color: var(--primario); }
+.destaque h1 { margin: 10px 0 14px; font-size: clamp(2.4rem, 5vw, 3.6rem); line-height: 1.02; font-weight: 800; }
+.destaque h1 em { font-style: normal; color: var(--primario); }
+.destaque p { margin-bottom: 24px; font-size: 1.1rem; }
+
+.destaque-onda {
+    position: absolute;
+    right: 20px;
+    left: 42%;
+    top: 50%;
+    transform: translateY(-50%);
+    filter: drop-shadow(0 0 18px rgba(122, 99, 255, 0.55));
+    opacity: 0.95;
+}
+
+.destaque-onda .onda span { background: linear-gradient(180deg, #a78bff, var(--primario)); }
+
+.mixes { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 16px; }
+
+.mix {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    height: 120px;
+    padding: 16px;
+    border-radius: 14px;
+    border: 1px solid var(--borda);
+    color: var(--texto);
+    transition: transform 0.2s;
+}
+
+.mix:hover { transform: translateY(-3px); }
+.mix strong { display: block; font-size: 1.05rem; }
+.mix span { font-size: 0.8rem; color: rgba(255, 255, 255, 0.7); }
+.mix i { font-size: 1.9rem; }
+
+.mix-0 { background: linear-gradient(160deg, #3b3b46, #121218); }
+.mix-1 { background: linear-gradient(160deg, #4f35f5, #1b1272); }
+.mix-2 { background: linear-gradient(160deg, #6d3bd6, #1f1048); }
+.mix-3 { background: linear-gradient(160deg, #2438d6, #0d1650); }
+.mix-4 { background: linear-gradient(160deg, #2e2e3a, #0a0a10); }
+
+@media (max-width: 700px) {
+    .destaque { padding: 28px 22px; }
+    .destaque-onda { left: 10%; opacity: 0.35; }
+}

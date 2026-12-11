@@ -1,0 +1,28 @@
+.grade-artistas { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 20px; }
+
+.card-artista {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    padding: 26px 18px;
+    text-align: center;
+    color: var(--texto);
+    background: var(--card);
+    border: 1px solid var(--borda);
+    border-radius: 18px;
+    transition: transform 0.2s, border-color 0.2s;
+}
+
+.card-artista:hover { transform: translateY(-4px); border-color: var(--primario); }
+.card-artista .avatar { width: 84px; height: 84px; font-size: 2rem; margin-bottom: 8px; }
+.card-artista small { color: var(--primario-claro); }
+.card-artista p {
+    margin-top: 6px;
+    font-size: 0.9rem;
+    color: var(--texto-suave);
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
